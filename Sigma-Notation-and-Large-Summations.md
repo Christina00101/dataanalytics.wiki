@@ -19,3 +19,13 @@ To add the first 10 cubes, that is, to denote 1 + 8 + 27 + … + 1000, we write
 
 ![image](https://github.com/Christina00101/dataanalytics/assets/155734132/9ba81518-7e18-486b-acae-0b2f80fd0fa3)
 
+
+Sigma notation can be used for sums involving subscripts (the small numbers or letters written lower than the letters they belongs to). In statistics, a collection of 100 scores can be written
+
+where the subscript tells which score we have. If we want the average of these 100 scores, we can write it as x1, x2, x3...x100
+
+The numerator is the sum of the scores. The denominator is the number of scores, namely 100.
+
+
+![image](https://github.com/Christina00101/dataanalytics/assets/155734132/442933b2-e962-41aa-b312-c78ebede0f41)
+
